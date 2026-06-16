@@ -9,7 +9,7 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>ir.tci.dakhl</groupId>
-    <artifactId>spring-security</artifactId>
+    <artifactId>spring-security-basic</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>spring-security</name>
     <description>spring-security</description>
